@@ -1,20 +1,20 @@
 {
-  "name": "vrplib",
-  "package": "vrplib",
-  "version": "1.0.0",
-  "title": "مكتبة vrplib — مكتبة vrplib للغة APL للغة APL",
-  "description": "مكتبة vrplib للغة APL. كلمات عربية للغة APL تلف حزمة vrplib.",
-  "entry": "vrplib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vrplib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vrplib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vrplib"
+ "name": "vrplib",
+ "package": "vrplib",
+ "version": "1.0.0",
+ "title": "مكتبة vrplib للغة APL",
+ "description": "مكتبة vrplib للغة APL. كلمات عربية للغة APL تلف حزمة vrplib.",
+ "entry": "vrplib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vrplib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vrplib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vrplib"
 }

@@ -3,7 +3,7 @@
  "package": "vrplib",
  "version": "1.0.0",
  "title": "مكتبة vrplib للغة APL",
- "description": "مكتبة vrplib للغة APL. كلمات عربية للغة APL تلف حزمة vrplib.",
+ "description": "قراءة مسائل توجيه المركبات وكتابتها بأسماء عربية: المسافات والحلول.",
  "entry": "vrplib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
